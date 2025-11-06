@@ -4,9 +4,9 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Cara Kerja Internet</title>
-
+  
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-
+  
   <link rel="stylesheet" href="style.css">
 </head>
 <body class="bg-light">
@@ -32,44 +32,120 @@
 
   <main class="container my-5">
     <div class="p-5 bg-white rounded shadow-sm">
-
+      
       <header class="text-center mb-5">
         <h1>Memahami Cara Kerja Internet</h1>
         <p class="lead">Dari Klik Hingga Konten Tampil di Layar Anda</p>
       </header>
-
+      
       <section id="umum" class="mb-5">
         <h2>1. Cara Kerja Internet Secara Umum</h2>
-        </section>
+        <p>Secara sederhana, internet adalah jaringan komputer global raksasa yang saling terhubung. [cite_start]Saat Anda mengakses sebuah website, prosesnya mengikuti **Model Client-Server** [cite: 32-49].</p>
+        <ul>
+          [cite_start]<li><strong>Client</strong>: Ini adalah perangkat Anda (laptop/HP) yang menggunakan software (browser) untuk *meminta* informasi [cite: 32-49, 44-46].</li>
+          [cite_start]<li><strong>Server</strong>: Ini adalah komputer kuat di tempat lain yang *menyimpan* data website dan *merespons* permintaan dari client [cite: 32-49, 47-49].</li>
+          <li><strong>ISP (Internet Service Provider)</strong>: Ini adalah perusahaan (seperti Telkom atau Biznet) yang menjadi gerbang Anda untuk terhubung ke jaringan global ini.</li>
+        </ul>
+        <p>Data dikirim dalam bentuk "paket-paket" kecil melalui infrastruktur fisik seperti kabel fiber optik bawah laut dan router yang mengarahkan paket tersebut ke tujuan yang tepat.</p>
+        <p class="mt-4"><strong>Sumber Referensi:</strong></p>
+        <ul>
+          <li>Materi Minggu 9 Pemrograman Web - Fondasi Node.js</li>
+          <li>BINUS UNIVERSITY BANDUNG. (2025). *Cara Kerja Internet: Dari Rumah ke Seluruh Dunia*.</li>
+          <li>RRI. (2025). *Mengetahui Cara Kerja Internet di Dunia*.</li>
+        </ul>
+      </section>
       <hr class="my-5">
-
+      
       <section id="browser" class="mb-5">
         <h2>2. Definisi dan Cara Kerja Browser</h2>
-        </section>
+        <p><strong>Web Browser</strong> (seperti Google Chrome, Firefox, Safari) adalah perangkat lunak (software) di sisi *Client* yang bertugas mengambil, memproses, dan menampilkan konten dari server web.</p>
+        <p>Cara kerjanya:</p>
+        <ol>
+          <li>Anda memasukkan URL (misal, `google.com`) ke browser.</li>
+          <li>Browser melakukan "DNS Lookup" untuk mencari alamat IP dari domain tersebut.</li>
+          <li>Browser mengirim **HTTP Request** ke server di alamat IP tadi.</li>
+          <li>Server mengirimkan **HTTP Response** berisi file (HTML, CSS, JavaScript).</li>
+          <li>Browser *merender* (menyusun dan menampilkan) file-file tersebut menjadi halaman web visual yang bisa Anda lihat.</li>
+        </ol>
+        <p class="mt-4"><strong>Sumber Referensi:</strong></p>
+        <ul>
+          <li>Telkom University. (2024). *Apa Itu Web Browser: Pengertian, Fungsi, dan Jenisnya*.</li>
+          <li>Dewaweb. (2024). *Mengetahui Apa Itu Web Browser, Sejarah, Cara Kerja*.</li>
+          <li>AMT IT Solutions. (2025). *Mengenal Web Browser, Cara Kerja, dan Fungsinya*.</li>
+        </ul>
+      </section>
       <hr class="my-5">
-
+      
       <section id="domain" class="mb-5">
         <h2>3. Definisi dan Cara Kerja Nama Domain</h2>
-        </section>
+        <p><strong>Nama Domain</strong> (seperti `google.com` atau `unhas.ac.id`) adalah alamat yang mudah diingat (human-readable) untuk mengidentifikasi sebuah website.</p>
+        <p>Bayangkan ini seperti "nama kontak" di HP Anda. Anda lebih mudah mengingat nama "Budi" daripada menghafal nomor HP-nya (misal `08123456789`). Dalam hal ini:</p>
+        <ul>
+          <li><strong>Nama Domain (Budi)</strong> = `google.com`</li>
+          <li><strong>Alamat IP (Nomor HP)</strong> = `172.217.14.228`</li>
+        </ul>
+        <p>Nama domain dikelola oleh organisasi global bernama ICANN (Internet Corporation for Assigned Names and Numbers).</p>
+        <p class="mt-4"><strong>Sumber Referensi:</strong></p>
+        <ul>
+          <li>Hostinger. (2025). *Apa Itu Domain? Pengertian Domain dan Jenis-Jenisnya*.</li>
+          <li>IDNIC - APJII. (2022). *Berkenalan dengan Domain, Fungsinya dan Cara Daftarnya*.</li>
+        </ul>
+      </section>
       <hr class="my-5">
-
+      
       <section id="dns" class="mb-5">
         <h2>4. Definisi dan Cara Kerja DNS</h2>
-        </section>
+        <p><strong>DNS (Domain Name System)</strong> adalah sistem yang berfungsi sebagai "buku telepon" internet. Tugas utamanya adalah menerjemahkan Nama Domain yang mudah diingat menjadi Alamat IP yang dimengerti komputer.</p>
+        <p>Saat Anda mengetik `google.com` di browser, browser Anda akan bertanya ke server DNS, "Hei, apa alamat IP untuk `google.com`?" Server DNS kemudian akan menjawab, "Itu ada di `172.217.14.228`." Proses ini disebut **DNS Lookup**.</p>
+        
+        <p class="mt-4"><strong>Sumber Referensi:</strong></p>
+        <ul>
+          <li>Kominfo Kubu Raya. (2020). *Masih Bingung Apa itu DNS? Perhatikan Penjelasan Fungsi dan Cara Kerjanya*.</li>
+          <li>Hostinger. (2025). *Apa Itu DNS? Pengertian, Kegunaan, dan Tipe Record DNS*.</li>
+          <li>Nurosoft. (2025). *Cara Kerja Internet: Proses, Teknologi, dan Masa Depannya*.</li>
+        </ul>
+      </section>
       <hr class="my-5">
-
+      
       <section id="hosting" class="mb-5">
         <h2>5. Definisi dan Cara Kerja Hosting</h2>
-        </section>
+        <p><strong>Web Hosting</strong> adalah layanan untuk menyimpan semua file (HTML, CSS, gambar, data) website Anda di sebuah komputer fisik yang disebut **server**.</p>
+        <p>Jika Nama Domain adalah *alamat* rumah Anda, maka Hosting adalah *tanah* atau *lahan* tempat Anda membangun rumah (website). Server ini selalu menyala 24/7 sehingga website Anda bisa diakses oleh siapa saja, kapan saja, dari mana saja di seluruh dunia.</p>
+        <p class="mt-4"><strong>Sumber Referensi:</strong></p>
+        <ul>
+          <li>Hostinger. (2025). *Apa itu hosting web? Pengertian, fungsi, dan jenisnya*.</li>
+          <li>Exabytes. (2023). *Hosting Website Adalah: Pengertian, Fungsi, dan Manfaatnya*.</li>
+        </ul>
+      </section>
       <hr class="my-5">
-
+      
       <section id="http" class="mb-5">
         <h2>6. Definisi dan Cara Kerja HTTP dan HTTPS</h2>
-        </section>
+        [cite_start]<p><strong>HTTP (Hypertext Transfer Protocol)</strong> adalah protokol atau "bahasa" yang digunakan oleh Client (browser) dan Server untuk berkomunikasi [cite: 50-67]. Ini adalah aturan yang menetapkan bagaimana pesan *request* dan *response* diformat.</p>
+        <ul>
+          [cite_start]<li><strong>Request</strong>: Client mengirim pesan seperti `GET /halaman-kontak` (artinya: "Tolong berikan saya file untuk halaman kontak") [cite: 61-64].</li>
+          [cite_start]<li><strong>Response</strong>: Server membalas dengan status (misal: `200 OK` - berhasil) dan datanya (file HTML, JSON, dll) [cite: 65-67].</li>
+        </ul>
+        <p><strong>HTTPS (Hypertext Transfer Protocol Secure)</strong> adalah versi aman dari HTTP. Perbedaan utamanya adalah **enkripsi**:</p>
+        <ul>
+          <li>Di **HTTP**, data dikirim sebagai teks biasa. Siapa pun di tengah jalan (hacker) bisa mengintipnya.</li>
+          <li>Di **HTTPS**, data dienkripsi menggunakan SSL/TLS. Hanya browser Anda dan server yang bisa membacanya. Inilah yang memunculkan ikon gembok (🔒) di browser Anda.</li>
+        </ul>
+        
 
+[Image of HTTP vs HTTPS diagram]
+
+        <p class="mt-4"><strong>Sumber Referensi:</strong></p>
+        <ul>
+          <li>Materi Minggu 9 Pemrograman Web - Fondasi Node.js</li>
+          <li>Amazon AWS. (n.d.). *HTTP vs HTTPS - Perbedaan Antara Protokol Transfer*.</li>
+          <li>Telkom University. (2024). *Perbedaan HTTPS dengan HTTP: Pengertian dan Fungsi*.</li>
+        </ul>
+      </section>
+      
     </div>
   </main>
-
+  
   <footer class="text-center p-4 text-muted">
     <p>Dibuat untuk Tugas Pemrograman Web</p>
   </footer>
