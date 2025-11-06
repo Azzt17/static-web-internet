@@ -1,0 +1,17 @@
+/* Membuat scroll-behavior mulus saat klik navigasi */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Memberi jarak atas agar judul section tidak tertutup navbar */
+section {
+  padding-top: 70px;
+  margin-top: -70px;
+}
+
+/* Membuat gambar responsif */
+img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
